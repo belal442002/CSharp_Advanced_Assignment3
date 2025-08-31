@@ -1,0 +1,14 @@
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\bin\Debug\net8.0\Assignment3.exe
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\bin\Debug\net8.0\Assignment3.deps.json
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\bin\Debug\net8.0\Assignment3.runtimeconfig.json
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\bin\Debug\net8.0\Assignment3.dll
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\bin\Debug\net8.0\Assignment3.pdb
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\Assignment3.GeneratedMSBuildEditorConfig.editorconfig
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\Assignment3.AssemblyInfoInputs.cache
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\Assignment3.AssemblyInfo.cs
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\Assignment3.csproj.CoreCompileInputs.cache
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\Assignment3.dll
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\refint\Assignment3.dll
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\Assignment3.pdb
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\Assignment3.genruntimeconfig.cache
+E:\materials\Route\C#_Advanced\D03\CSharp_Advanced\Assignment3\obj\Debug\net8.0\ref\Assignment3.dll

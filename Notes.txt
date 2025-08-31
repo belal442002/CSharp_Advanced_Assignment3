@@ -1,0 +1,46 @@
+Delegates in General
+A delegate is a type-safe object that holds a reference to a method (or multiple methods).
+Think of it as a "function pointer" but type-safe and object-oriented.
+A delegate specifies:
+The return type of the method(s) it can reference.
+The parameter list of the method(s) it can reference.
+
+
+User-Defined Delegates
+You create them when built-in delegates don’t express your scenario clearly, or when you want stronger naming / readability.
+Declaring a Delegate
+public delegate int MathOperation(int x, int y);
+
+This means: any method that takes two int parameters and returns an int can be stored in this delegate.
+Using a User-Defined Delegate
+Declare methods that match the delegate signature.
+Create an instance of the delegate pointing to those methods.
+Invoke the delegate like calling a method.
+Features
+Delegates can reference instance methods or static methods.
+Delegates can be multicast (combine multiple methods with +=).
+Used for events, callbacks, plugin systems, etc.
+
+
+Built-in Delegates
+C# already provides common delegate types so you don’t always have to define your own.
+1. Action
+Represents a method that returns void.
+Can take 0 to 16 input parameters.
+Examples:
+Action → method with no parameters, returns void.
+Action<int, string> → method with two parameters (int, string), returns void.
+Useful for event handlers, callbacks, etc.
+2. Func
+Represents a method that returns a value.
+Can take 0 to 16 input parameters.
+The last type parameter specifies the return type.
+Examples:
+Func<int> → method with no input, returns int.
+Func<int, string, bool> → method with two parameters (int, string), returns bool.
+3. Predicate
+Specialized delegate that always returns a bool.
+Takes exactly one parameter.
+Equivalent to: Func<T, bool>.
+Example: Predicate<string> → method that takes a string and returns a bool.
+Often used in filtering (e.g., List<T>.Find, List<T>.RemoveAll).
